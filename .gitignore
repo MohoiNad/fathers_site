@@ -1,0 +1,16 @@
+node_modules/
+.next/
+.env*
+!.env.example
+tsconfig.tsbuildinfo
+
+out/
+public/sw.js
+public/manifest.webmanifest
+public/offline.html
+release/
+.github-publish/
+/сайт/
+# Keep camera originals local; the application publishes WebP copies.
+/public/art/*.jpg
+/public/art/*.png

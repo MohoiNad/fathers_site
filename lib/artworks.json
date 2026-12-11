@@ -1,0 +1,211 @@
+[
+  {
+    "slug": "red-flowers",
+    "title": "Энергия красных цветов",
+    "series": "Цветы",
+    "year": null,
+    "size": null,
+    "medium": null,
+    "images": [
+      "/art/red-flowers-0.webp",
+      "/art/red-flowers-1.webp"
+    ]
+  },
+  {
+    "slug": "doubt",
+    "title": "Сомнение",
+    "series": "Цветы",
+    "year": 2026,
+    "size": "50 × 40 см",
+    "medium": "Акрил, смешанная техника",
+    "images": [
+      "/art/doubt-0.webp"
+    ]
+  },
+  {
+    "slug": "pressure",
+    "title": "Давление",
+    "series": "Цветы",
+    "year": 2026,
+    "size": "70 × 50 см",
+    "medium": "Акрил, смешанная техника",
+    "images": [
+      "/art/pressure-0.webp"
+    ]
+  },
+  {
+    "slug": "revival",
+    "title": "Оживание",
+    "series": "Цветы",
+    "year": 2026,
+    "size": "Два холста, 60 × 30 см каждый",
+    "medium": "Акрил, текстурная паста, смешанная техника",
+    "images": [
+      "/art/revival-0.webp",
+      "/art/revival-1.webp",
+      "/art/revival-2.webp"
+    ]
+  },
+  {
+    "slug": "night-lanterns",
+    "title": "Ночные фонарики",
+    "series": "Цветы",
+    "year": 2026,
+    "size": "50 × 40 см",
+    "medium": "Акрил, смешанная техника",
+    "images": [
+      "/art/night-lanterns-0.webp"
+    ]
+  },
+  {
+    "slug": "fall",
+    "title": "Листопад",
+    "series": "Цветы",
+    "year": null,
+    "size": null,
+    "medium": null,
+    "images": [
+      "/art/fall-0.webp"
+    ]
+  },
+  {
+    "slug": "crossroads",
+    "title": "Перекресток",
+    "series": "Энергия",
+    "year": 2026,
+    "size": "50 × 70 см",
+    "medium": "Акрил, смешанная техника",
+    "images": [
+      "/art/crossroads-0.webp",
+      "/art/crossroads-1.webp"
+    ]
+  },
+  {
+    "slug": "waltz",
+    "title": "Вальс",
+    "series": "Энергия",
+    "year": 2026,
+    "size": "30 × 40 см",
+    "medium": "Акрил, смешанная техника",
+    "images": [
+      "/art/waltz-0.webp"
+    ]
+  },
+  {
+    "slug": "hello",
+    "title": "Здравствуйте",
+    "series": "Энергия",
+    "year": 2026,
+    "size": "30 × 40 см",
+    "medium": "Акрил, смешанная техника",
+    "images": [
+      "/art/hello-0.webp"
+    ]
+  },
+  {
+    "slug": "aside",
+    "title": "Стороной",
+    "series": "Энергия",
+    "year": 2026,
+    "size": "30 × 40 см",
+    "medium": "Акрил, смешанная техника",
+    "images": [
+      "/art/aside-0.webp",
+      "/art/aside-1.webp"
+    ]
+  },
+  {
+    "slug": "sommelier",
+    "title": "Сомелье",
+    "series": "Энергия",
+    "year": 2026,
+    "size": "40 × 30 см",
+    "medium": "Акрил, смешанная техника",
+    "images": [
+      "/art/sommelier-0.webp"
+    ]
+  },
+  {
+    "slug": "far-away",
+    "title": "Где то далеко",
+    "series": "Энергия",
+    "year": 2026,
+    "size": "30 × 40 см",
+    "medium": "Акрил, смешанная техника",
+    "images": [
+      "/art/far-away-0.webp"
+    ]
+  },
+  {
+    "slug": "depth",
+    "title": "Глубина",
+    "series": "Энергия",
+    "year": 2026,
+    "size": "40 × 30 см",
+    "medium": "Акрил, смешанная техника",
+    "images": [
+      "/art/depth-0.webp",
+      "/art/depth-1.webp"
+    ]
+  },
+  {
+    "slug": "reaction",
+    "title": "Реакция",
+    "series": "Энергия",
+    "year": 2026,
+    "size": "30 × 40 см",
+    "medium": "Акрил, смешанная техника",
+    "images": [
+      "/art/reaction-0.webp",
+      "/art/reaction-1.webp"
+    ]
+  },
+  {
+    "slug": "cold",
+    "title": "Холодно",
+    "series": "Энергия",
+    "year": 2026,
+    "size": "30 × 40 см",
+    "medium": "Акрил, смешанная техника",
+    "images": [
+      "/art/cold-0.webp",
+      "/art/cold-1.webp"
+    ]
+  },
+  {
+    "slug": "beginning",
+    "title": "Началось",
+    "series": "Энергия",
+    "year": 2026,
+    "size": "30 × 40 см",
+    "medium": "Акрил, смешанная техника",
+    "images": [
+      "/art/beginning-0.webp"
+    ]
+  },
+  {
+    "slug": "awakening",
+    "title": "Пробуждение",
+    "series": "Энергия",
+    "year": 2026,
+    "size": "50 × 50 см",
+    "medium": "Акрил, смешанная техника",
+    "images": [
+      "/art/awakening-0.webp",
+      "/art/awakening-1.webp",
+      "/art/awakening-2.webp"
+    ]
+  },
+  {
+    "slug": "shadows",
+    "title": "Буйство теней",
+    "series": "Энергия",
+    "year": 2026,
+    "size": "70 × 50 см",
+    "medium": "Акрил, смешанная техника",
+    "images": [
+      "/art/shadows-0.webp",
+      "/art/shadows-1.webp"
+    ]
+  }
+]
