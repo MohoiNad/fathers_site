@@ -1,5 +1,16 @@
 [
   {
+    "slug": "tenderness",
+    "title": "Нежность",
+    "series": "Цветы",
+    "year": null,
+    "size": null,
+    "medium": null,
+    "images": [
+      "/art/tenderness-0.webp"
+    ]
+  },
+  {
     "slug": "red-flowers",
     "title": "Энергия красных цветов",
     "series": "Цветы",

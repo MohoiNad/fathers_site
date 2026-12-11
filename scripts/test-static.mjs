@@ -22,4 +22,4 @@ for(const a of arts)for(const img of a.images)assert.ok((await stat('out'+img)).
 const sw=await readFile('out/sw.js','utf8');assert.ok(!sw.includes('= BUILD_CONFIG;'));assert.ok(sw.includes('skipWaiting'));assert.ok(sw.includes('addAll'));
 assert.ok((await stat('out/offline.html')).size>0);await stat('out/.nojekyll');
 const htmlFiles=(await files('out')).filter(p=>p.endsWith('.html')).length;
-console.log(`Static export passed: ${htmlFiles} HTML files, 18 works, scoped assets and links, PWA manifest/icons/worker, no API dependency. Base path: ${root}`);
+console.log(`Static export passed: ${htmlFiles} HTML files, ${arts.length} works, scoped assets and links, PWA manifest/icons/worker, no API dependency. Base path: ${root}`);
